@@ -1,6 +1,5 @@
-## Run Server-Application 
 
-### For Development
+## For Development
 1.) Check if [Apache-Maven](http://maven.apache.org/run-maven/index.html) is installed (run in console)
 
 `mvn --version`
@@ -17,5 +16,5 @@
 
 [localhost:8080/app](http://localhost:8080/app)
 
-### For installation on Java-Webserver
+## For installation on Java-Webserver
 information will follow
