@@ -17,3 +17,14 @@
 
 ## For installation on Java-Webserver
 information will follow
+
+## Configuration
+
+1.) update (credentials.properties)[https://github.com/HTWK-App/Server-Application/blob/master/src/main/resources/credentials.properties]
+
+`get credentials for mensa-api access 
+mensa.auth = "insert base64 encoded user:password"
+
+mail secrets 
+mail.secret = "insert mail secret here to get credentials encrypted"
+mail.salt = "insert a salt here to get the encryption more stronger"`
