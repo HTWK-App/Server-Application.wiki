@@ -1,4 +1,3 @@
-
 ## For Development
 1.) Check if [Apache-Maven](http://maven.apache.org/run-maven/index.html) is installed (run in console)
 
@@ -14,7 +13,7 @@
 
 4.) open windows in your browser (the given url should match)
 
-[localhost:8080/app](http://localhost:8080/app)
+[http://localhost:8080/app](http://localhost:8080/app)
 
 ## For installation on Java-Webserver
 information will follow
