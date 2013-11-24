@@ -4,5 +4,4 @@ Welcome to the Server-Application wiki!
 
 * Overview
 * Installation/Configuration
-* API
-
+* [API](API---Reference)
