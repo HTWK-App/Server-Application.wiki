@@ -20,7 +20,7 @@ information will follow
 
 ## Configuration
 
-1.) update [credentials.properties](https://github.com/HTWK-App/Server-Application/blob/master/src/main/resources/credentials.properties)
+1.) create credentials.properties in folder src/main/resources/
 
 ``` 
 # get credentials for mensa-api access 
