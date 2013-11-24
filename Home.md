@@ -1,7 +1,12 @@
-Welcome to the Server-Application wiki!
+# Welcome to the Server-Application wiki!
 
-# Getting Started
-
-* Overview
 * [Installation/Configuration](wiki/Installation-&-Configuration)
 * [API](wiki/API---Reference)
+
+
+## Getting Started
+preconditions:
+* installed jre
+* installed maven (http://books.sonatype.com/mvnref-book/reference/installation-sect-maven-install.html)
+* webbrowser (like Chrome, Firefox, ...)
+
