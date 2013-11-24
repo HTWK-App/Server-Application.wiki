@@ -101,11 +101,11 @@
 
 * get **credentials** for MailBox and QIS 
 
-`curl -XPOST http://localhost:8080/app/auth/get?username={username}&password={password}`
+`curl -XPOST http://localhost:8080/app/auth?username={username}&password={password}`
 
 * get **username & password** from encryptedCredentials (for debugging)
 
-`curl -XPOST http://localhost:8080/app/auth/get?credentials={encryptedCredentials}`
+`curl -XGET http://localhost:8080/app/auth?credentials={encryptedCredentials}`
 
 ## QIS
 
