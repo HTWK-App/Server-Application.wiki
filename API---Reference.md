@@ -111,7 +111,7 @@
 
 ## Mail
 
-* get the last {offset} mails (default 10)
+* get the last {offset,default 10} mails
 
 `curl -XGET http://localhost:8080/app/mailbox/get?credentials={credentials}&offset={offset}`
 
