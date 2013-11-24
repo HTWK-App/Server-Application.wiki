@@ -41,14 +41,64 @@
 
 ## News
 
-* get default rss feeds 
+* get default rss feed collection (with feddIds)
 
 `curl -XGET http://localhost:8080/app/news`
 
+* get default rss feed by feedId
+
+`curl -XGET http://localhost:8080/app/news?feed={feedIds}`
+
 ## Mensa
+
+* get list of all canteens
+
+`curl -XGET http://localhost:8080/app/mensa`
+
+* get menu of today 
+
+`curl -XGET http://localhost:8080/app/mensa/{location}`
+
+* get menu for the given day (yyyyMMdd)
+
+`curl -XGET http://localhost:8080/app/mensa/{location}/{date}`
 
 ## Timetable
 
+* get the calendar of the current semester
+
+`curl -XGET http://localhost:8080/app/timetable/cal`
+
+* get all courses of the current semester (ws/ss)
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}`
+
+* get all courses for the requested **faculty** of the current semester (ws/ss)
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}`
+
+* get the timetable for the requested SemGroup
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}`
+
+* get a list of all Subjects for the requested SemGroup
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/list`
+
+* get description for the requested Subject
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/list/{id}`
+
+* get the timetable for the requested SemGroup and calendar week
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/{kw}`
+
+* get the timetable for the requested SemGroup, calendar week and day (0 = Mo, 6=Su)
+
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/{kw}`
+
 ## Qis
+
+
 
 ## Mail
