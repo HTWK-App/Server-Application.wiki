@@ -97,8 +97,32 @@
 
 `curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/{kw}`
 
-## Qis
+## Authentication
 
+* get **credentials** for MailBox and QIS 
 
+`curl -XPOST http://localhost:8080/app/mailbox/get?username={username}&password={password}`
+
+## QIS
+
+* get current marks and information from QIS
+
+`curl -XGET http://localhost:8080/app/qis/get?credentials={credentials}`
 
 ## Mail
+
+* get the last {offset} mails (default 10)
+
+`curl -XGET http://localhost:8080/app/mailbox/get?credentials={credentials}&offset={offset}`
+
+* get the attachment of an email 
+
+`curl -XGET http://localhost:8080/app/mailbox/get/{mailId}?attachmentName={attachmentName}&credentials={credentials}`
+
+* get all new mails 
+
+`curl -XGET http://localhost:8080/app/mailbox/new?credentials={credentials}`
+
+* send a new mail (cc optional)
+
+`curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&to={to[]}&cc={cc[]}&subject={subject}&message={message}`
