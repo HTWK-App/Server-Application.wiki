@@ -1,6 +1,6 @@
 Welcome to the Server-Application wiki!
 
-# Gettings Started
+# Getting Started
 
 * Overview
 * [Installation/Configuration](wiki/Installation-&-Configuration)
