@@ -79,23 +79,23 @@
 
 * get the timetable for the requested SemGroup
 
-`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}`
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/timetable?semgroup={semGroup}`
 
 * get a list of all Subjects for the requested SemGroup
 
-`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/list`
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/courses?semgroup={semGroup}`
 
 * get description for the requested Subject
 
-`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/list/{id}`
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/courses/{id}?semgroup={semGroup}`
 
 * get the timetable for the requested SemGroup and calendar week
 
-`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/{kw}`
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/week/{kw}?semgroup={semGroup}`
 
 * get the timetable for the requested SemGroup, calendar week and day (0 = Mo, 6=Su)
 
-`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/{semGroup}/{kw}`
+`curl -XGET http://localhost:8080/app/timetable/{semester}/{fac}/week/{kw}/{day}?semgroup={semGroup}`
 
 ## Authentication
 
