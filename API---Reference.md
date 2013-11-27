@@ -9,13 +9,13 @@
 
 `curl -XGET http://localhost:8080/app/info/staff`
 
-* get information for **a special** staff-member/professor
+* get detailed information for **a special** staff-member/professor
 
 `curl -XGET http://localhost:8080/app/info/staff/{cuid}`
 
-* get **detailed** information **a special** the staff-member/professor
+* get **pic** information **a special** the staff-member/professor
 
-`curl -XGET http://localhost:8080/app/info/staff/{cuid}/detailed`
+`curl -XGET http://localhost:8080/app/info/staff/{cuid}/pic`
 
 ### Buildings
 * get information for **ALL** buildings
@@ -31,13 +31,13 @@
 
 `curl -XGET http://localhost:8080/app/info/sport`
 
-* get information for **a special** sport course
+* get detailed information for **a special** sport course
 
 `curl -XGET http://localhost:8080/app/info/sport/{id}`
 
-* get **detailed** information for **a special** sport course
+* get **pic** information for **a special** sport course
 
-`curl -XGET http://localhost:8080/app/info/sport/{id}/detailed`
+`curl -XGET http://localhost:8080/app/info/sport/{id}/pic`
 
 ## News
 
