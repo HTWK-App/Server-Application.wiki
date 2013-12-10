@@ -53,15 +53,15 @@
 
 * get list of all canteens
 
-`curl -XGET http://localhost:8080/app/mensa/list`
+`curl -XGET http://localhost:8080/app/mensa`
 
 * get menu of today 
 
-`curl -XGET http://localhost:8080/app/mensa/get/{location}`
+`curl -XGET http://localhost:8080/app/mensa/{location}`
 
 * get menu for the given day (yyyyMMdd)
 
-`curl -XGET http://localhost:8080/app/mensa/get/{location}/{date}`
+`curl -XGET http://localhost:8080/app/mensa/{location}/{date}`
 
 ## Timetable
 
