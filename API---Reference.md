@@ -99,34 +99,38 @@
 
 ## Authentication
 
-* get **credentials** for MailBox and QIS 
+* get **credentials** and **salt** for MailBox and QIS 
 
 `curl -XPOST http://localhost:8080/app/auth?username={username}&password={password}`
 
-* get **username & password** from encryptedCredentials (for debugging)
+* get **username & password** from encryptedCredentials (for debugging only)
 
-`curl -XGET http://localhost:8080/app/auth?credentials={encryptedCredentials}`
+`curl -XGET http://localhost:8080/app/auth?credentials={encryptedCredentials}<&salt={salt}>`
 
 ## QIS
 
 * get current marks and information from QIS
 
-`curl -XGET http://localhost:8080/app/qis/get?credentials={credentials}`
+`curl -XGET http://localhost:8080/app/qis/get?credentials={credentials}&salt={salt}`
 
 ## Mail
 
 * get the last {offset,default 10} mails
 
-`curl -XGET http://localhost:8080/app/mailbox/get?credentials={credentials}&offset={offset}`
+`curl -XGET http://localhost:8080/app/mailbox/get?credentials={credentials}&salt={salt}&offset={offset}`
 
 * get the attachment of an email 
 
-`curl -XGET http://localhost:8080/app/mailbox/get/{mailId}?attachmentName={attachmentName}&credentials={credentials}`
+`curl -XGET http://localhost:8080/app/mailbox/get/{mailId}?attachmentName={attachmentName}&credentials={credentials}&salt={salt}`
+
+* get a single email
+
+`curl -XGET http://localhost:8080/app/mailbox/get/{mailId}?credentials={credentials}&salt={salt}`
 
 * get all new mails 
 
-`curl -XGET http://localhost:8080/app/mailbox/new?credentials={credentials}`
+`curl -XGET http://localhost:8080/app/mailbox/new?credentials={credentials}&salt={salt}`
 
 * send a new mail (cc optional)
 
-`curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&to={to[]}&cc={cc[]}&subject={subject}&message={message}`
+`curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&salt={salt}&to={to[]}<&cc={cc[]}>&subject={subject}&message={message}`
