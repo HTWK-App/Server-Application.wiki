@@ -47,7 +47,7 @@
 
 * get default rss feed by feedId (optional parameter: offset, limit)
 
-`curl -XGET http://localhost:8080/app/news?feed={feedIds}<&offset={offset}&limit={limit}>`
+`curl -XGET http://localhost:8080/app/news/get?feed={feedIds}<&offset={offset}&limit={limit}>`
 
 ## Mensa
 
