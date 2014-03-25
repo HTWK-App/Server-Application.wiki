@@ -134,3 +134,18 @@
 * send a new mail (cc optional)
 
 `curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&salt={salt}&to={to[]}<&cc={cc[]}>&subject={subject}&message={message}`
+
+## Rooms
+
+* get the distance between given location (latlng or address) and all listed buildings
+
+`curl -XGET http://localhost:8080/app/room/location?location={latlng|address}`
+
+### the following requests are only possible, if the server hat an IP inside the campus
+* get all empty rooms for the given semester and week (todays weekday)
+
+`curl -XGET http://localhost:8080/app/room/{semester}/{week}`
+
+* get all empty rooms for the given semester, week and weekday (Mo=1 to Sun=7)
+
+`curl -XGET http://localhost:8080/app/room/{semester}/{week}/{weekday}`
