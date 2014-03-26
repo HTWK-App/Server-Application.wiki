@@ -136,6 +136,10 @@
 
 `curl -XGET http://localhost:8080/app/mailbox/new?credentials={credentials}&salt={salt}`
 
+* set status **read** to the given mail
+
+`curl -XPOST http://localhost:8080/app/mailbox/status/{mailId}?credentials={credentials}&salt={salt}`
+
 * send a new mail (cc optional)
 
 `curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&salt={salt}&to={to[]}<&cc={cc[]}>&subject={subject}&message={message}&from={forename surname}`
