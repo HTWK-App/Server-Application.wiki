@@ -4,6 +4,11 @@
 
 `curl -XGET http://localhost:8080/app/info`
 
+### Academical Calendar
+* get information for the given semester{ss|ws}
+
+`curl -XGET http://localhost:8080/app/info/academical/{semester}`
+
 ### Staff
 * get information for **ALL** the staff/professors
 
@@ -133,7 +138,7 @@
 
 * send a new mail (cc optional)
 
-`curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&salt={salt}&to={to[]}<&cc={cc[]}>&subject={subject}&message={message}`
+`curl -XPOST http://localhost:8080/app/mailbox/send?credentials={credentials}&salt={salt}&to={to[]}<&cc={cc[]}>&subject={subject}&message={message}&from={forename surname}`
 
 ## Rooms
 
@@ -146,6 +151,6 @@
 
 `curl -XGET http://localhost:8080/app/room/{semester}/{week}`
 
-* get all empty rooms for the given semester, week and weekday (Mo=1 to Sun=7)
+* get all empty rooms for the given semester, week and weekday (Mo=1 to Sun=7) 
 
 `curl -XGET http://localhost:8080/app/room/{semester}/{week}/{weekday}`
