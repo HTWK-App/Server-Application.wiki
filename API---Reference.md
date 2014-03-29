@@ -150,7 +150,7 @@
 
 `curl -XGET http://localhost:8080/app/room/location?location={latlng|address}`
 
-### the following requests are only possible, if the server hat an IP inside the campus
+### the following requests are only possible, if the server has an IP inside the campus
 * get all empty rooms for the given semester and week (todays weekday)
 
 `curl -XGET http://localhost:8080/app/room/{semester}/{week}`
