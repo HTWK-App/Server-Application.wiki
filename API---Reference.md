@@ -120,9 +120,9 @@
 
 ## Mail
 
-* get the last {offset,default 10} mails
+* get the given range of mail {limit(default 10), offset(default=0)} mails
 
-`curl -XGET http://localhost:8080/app/mailbox/get?credentials={credentials}&salt={salt}&offset={offset}`
+`curl -XGET http://localhost:8080/app/mailbox/get?credentials={credentials}&salt={salt}&offset={offset}&limit={limit}`
 
 * get the attachment of an email 
 
@@ -158,3 +158,9 @@
 * get all empty rooms for the given semester, week and weekday (Mo=1 to Sun=7) 
 
 `curl -XGET http://localhost:8080/app/room/{semester}/{week}/{weekday}`
+
+## Weather
+
+* get the forecast of weather(3 days) for the given location (latlng or address) 
+
+`curl -XGET http://localhost:8080/app/weather?location={latlng|address}`
