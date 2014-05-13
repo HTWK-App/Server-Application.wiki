@@ -134,7 +134,7 @@
 
 * get all new mails 
 
-`curl -XGET http://localhost:8080/app/mailbox/new?credentials={credentials}&salt={salt}`
+`curl -XGET http://localhost:8080/app/mailbox/get/new?credentials={credentials}&salt={salt}`
 
 * set status **read** to the given mail
 
