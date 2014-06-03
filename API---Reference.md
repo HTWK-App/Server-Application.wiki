@@ -161,6 +161,6 @@
 
 ## Weather
 
-* get the forecast of weather(3 days) for the given location (latlng or address) 
+* get the forecast of weather(3 days) for the given location (latlng or address) and (if configured) customIcons (default=false)
 
-`curl -XGET http://localhost:8080/app/weather?location={latlng|address}`
+`curl -XGET http://localhost:8080/app/weather?location={latlng|address}<&customIcons=true>`
