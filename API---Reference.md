@@ -1,6 +1,6 @@
 ## Information
 
-* get information about all possible actions
+* get some default information about data sources --> not complete
 
 `curl -XGET http://localhost:8080/app/info`
 
@@ -18,18 +18,18 @@
 
 `curl -XGET http://localhost:8080/app/info/staff/{cuid}`
 
-* get **pic** information **a special** the staff-member/professor
+* get **pic** information for **a special** staff-member/professor
 
 `curl -XGET http://localhost:8080/app/info/staff/{cuid}/pic`
 
 ### Buildings
 * get information for **ALL** buildings
 
-`curl -XGET http://localhost:8080/app/info/building`
+`curl -XGET http://localhost:8080/app/info/buildings`
 
 * get information for **a special** building
 
-`curl -XGET http://localhost:8080/app/info/building/{id}`
+`curl -XGET http://localhost:8080/app/info/buildings/{id}`
 
 ### Sports
 * get information for **ALL** sport courses
@@ -60,7 +60,7 @@
 
 `curl -XGET http://localhost:8080/app/mensa`
 
-* get menu of today 
+* get menu for the current day
 
 `curl -XGET http://localhost:8080/app/mensa/{location}`
 
@@ -146,7 +146,7 @@
 
 ## Rooms
 
-* get the distance between given location (latlng or address) and all listed buildings
+* get the distance between given location (lat,lng or address) and all listed buildings
 
 `curl -XGET http://localhost:8080/app/room/location?location={latlng|address}`
 
@@ -158,9 +158,3 @@
 * get all empty rooms for the given semester, week and weekday (Mo=1 to Sun=7) 
 
 `curl -XGET http://localhost:8080/app/room/{semester}/{week}/{weekday}`
-
-## Weather
-
-* get the forecast of weather(3 days) for the given location (latlng or address) and (if configured) customIcons (default=false)
-
-`curl -XGET http://localhost:8080/app/weather?location={latlng|address}<&customIcons=true>`
